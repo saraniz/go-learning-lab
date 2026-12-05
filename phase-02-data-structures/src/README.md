@@ -1,3 +1,10 @@
-# Phase 2 source examples
+# Phase 2 practice programs
 
-Use this folder for Go practice programs that accompany the Phase 2 notes. Put separate executable exercises in separate subdirectories, such as `arrays/`, `slices/`, `maps/`, and `structs/`; each executable directory should have one `package main` and one `func main()`.
+These two small terminal programs practice structs, maps, and slices. Run commands from this `src` folder:
+
+```text
+go run ./student-management
+go run ./inventory-manager
+```
+
+Each subfolder has its own `package main`; the module file in this folder lets both programs share one Go module.
